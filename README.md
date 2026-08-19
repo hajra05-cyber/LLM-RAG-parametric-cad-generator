@@ -1,42 +1,54 @@
 # LLM-RAG-parametric-cad-generator
-An intelligent RAG and LLM-based system for generating parametric 3D CAD models in OpenSCAD from natural-language descriptions.
+An intelligent RAG and LLM-based system for generating parametric 3D CAD models in OpenSCAD from natural-language descriptions. 
 
-## 🎥 Demo
+# 🎥 Demo
 
 A short application demonstration is included in the repository:
 
-**[App Preview RAG Testing.mp4](./App%20Preview%20RAG%20Testing.mp4)**
+**[App Preview RAG Testing.mp4]**
 
-## 📁 Project Structure
+# Project Structure
 
-```text
-├── Data Cleaning and Preprocessing/
-├── LLM Finetuning/
-├── RAG, Streamlit App and Evaluation/
+# LLM-RAG-parametric-cad-generator/
+│
 ├── Scad files webscraping and extraction code/
-├── App Preview RAG Testing.mp4
+│   ├── SCAD file extraction
+│   ├── Parameter extraction
+│   ├── File cleaning
+│   ├── File renaming
+│   └── Rendering checks
+│
+# ── Data Cleaning and Preprocessing/
+│   ├── Dataset preparation
+│   ├── Duplicate detection
+│   ├── Filename cleaning
+│   ├── Non-ASCII detection
+│   ├── Foreign file / abbreviation detection
+│   ├── Code cleaning
+│   ├── Attribution generation
+│   ├── JSONL conversion
+│   └── LLM-ready CSV preparation
+│
+# ── LLM Finetuning/
+│   ├── Fine-tuning Round 1
+│   ├── Fine-tuning Round 2
+│   ├── Fine-tuning Round 3
+│   ├── Fine-tuning Round 5
+│   └── Meta Llama 2 fine-tuning pipeline
+│
+# ── RAG, Streamlit App and Evaluation/
+│   ├── RAG Pipeline
+│   ├── Retrieval evaluation
+│   ├── Streamlit application
+│   └── Application live testing
+│
+# ── App Preview RAG Testing.mp4
 ├── README.md
 ├── LICENSE
 └── .gitignore
-```
 
-### Data Cleaning and Preprocessing
 
-Contains notebooks for cleaning, deduplication, filename processing, validation, and preparing SCAD data for LLM use.
-
-### SCAD File Extraction
-
-Contains code for web scraping, extracting SCAD files and parameters, cleaning files, and checking rendering.
-
-### LLM Fine-Tuning
-
-Contains multiple fine-tuning experiments and training pipelines using the prepared dataset.
-
-### RAG & Streamlit App
-
-Contains the RAG pipeline, retrieval evaluation, Streamlit application, and live testing code.
-
-## 🔄 Workflow
+# Workflow
 
 ```text
 SCAD Data
@@ -50,15 +62,29 @@ Streamlit Application
 Parametric CAD Code
 ```
 
-## 🛠️ Technologies
+# 🛠️ Technologies
 
-* Python
-* Jupyter Notebooks
-* LLM Fine-Tuning
-* Retrieval-Augmented Generation (RAG)
-* Streamlit
-* OpenSCAD / SCAD
-* Data Processing & Evaluation
+Python IDE
+Jupyter and google Collab Notebooks
+OpenSCAD Software
+RunPod for GPUs
+BeautifulSoup4 for web scraping
+OpenPyXL for Excel processing
+Sentence Transformers for embeddings
+Transformers for LLMs / fine-tuning
+PyTorch for model training
+PEFT for LoRA/parameter-efficient fine-tuning
+Datasets for training dataset handling
+Accelerate for training/inference
+Pandas for data processing
+NumPy for numerical processing
+Scikit-learn for evaluation/data processing
+Requests for web requests
+LangChain for RAG orchestration
+FAISS for retrieval
+BM25 for retrieval
+Streamlit for application
+
 
 ## 📄 License
 
