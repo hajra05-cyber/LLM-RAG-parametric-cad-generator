@@ -7,44 +7,49 @@ A short application demonstration is included in the repository:
 
 **[App Preview RAG Testing.mp4]**
 
-# Project Structure
+## 📁 Project Structure
 
-# LLM-RAG-parametric-cad-generator/
+- **Scad files webscraping and extraction code/**
+  - SCAD file extraction
+  - Parameter extraction
+  - File cleaning
+  - File renaming
+  - Rendering checks
 
-#   Scad files webscraping and extraction code/
-SCAD file extraction
-Parameter extraction
-File cleaning
-File renaming
-Rendering checks
+- **Data Cleaning and Preprocessing/**
+  - Dataset preparation
+  - Duplicate detection
+  - Filename cleaning
+  - Non-ASCII detection
+  - Foreign file / abbreviation detection
+  - Code cleaning
+  - Attribution generation
+  - JSONL conversion
+  - LLM-ready CSV preparation
 
-#   Data Cleaning and Preprocessing/
-Dataset preparation
-Duplicate detection
-Filename cleaning
-Non-ASCII detection
-Foreign file / abbreviation detection
-Code cleaning
-Attribution generation
-JSONL conversion
-LLM-ready CSV preparation
+- **LLM Finetuning/**
+  - Fine-tuning Round 1
+  - Fine-tuning Round 2
+  - Fine-tuning Round 3
+  - Meta Llama 2 fine-tuning pipeline
 
-#   LLM Finetuning/
-Fine-tuning Round 1
-Fine-tuning Round 2
-Fine-tuning Round 3
-Meta Llama 2 fine-tuning pipeline
+- **RAG, Streamlit App and Evaluation/**
+  - RAG pipeline
+  - Retrieval evaluation
+  - Streamlit application
+  - Application live testing
 
-#   RAG, Streamlit App and Evaluation/
-RAG Pipeline
-Retrieval evaluation
-Streamlit application
-Application live testing
+- **App Preview RAG Testing.mp4**
+  - Application demonstration
 
-# App Preview RAG Testing.mp4
-# README.md
-# LICENSE
-# .gitignore
+- **README.md**
+  - Project documentation
+
+- **LICENSE**
+  - Project license
+
+- **.gitignore**
+  - Git configuration
 
 
 # Workflow
