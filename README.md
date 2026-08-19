@@ -11,13 +11,13 @@ A short application demonstration is included in the repository:
 
 # LLM-RAG-parametric-cad-generator/
 │
-├── Scad files webscraping and extraction code/
-│   ├── SCAD file extraction
-│   ├── Parameter extraction
-│   ├── File cleaning
-│   ├── File renaming
-│   └── Rendering checks
-│
+#  Scad files webscraping and extraction code/
+SCAD file extraction
+Parameter extraction
+File cleaning
+File renaming
+Rendering checks
+
 # ── Data Cleaning and Preprocessing/
 │   ├── Dataset preparation
 │   ├── Duplicate detection
